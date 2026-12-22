@@ -1,3 +1,4 @@
+Version publique
 # Notifieur de nouvelles formations sur slack
 mise à jour : 22/12/2026 par Vivien Perrot
 
