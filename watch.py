@@ -1,3 +1,5 @@
+"""Version publique"""
+
 """mise à jour : 22/12/2026"""
 """par Vivien Perrot"""
 """notifieur de nouvelles formations sur slack"""
@@ -13,7 +15,7 @@ from bs4 import BeautifulSoup
 
 URL = "https://www.microfactory.be/event"   # Page web event microfactory.be
 SELECTOR = ".col-md-6"                      # Classe de l'element formation sur la page
-WEBHOOK = "https://hooks.slack.com/services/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" # Webhook du bot Slack
+WEBHOOK = "..." # Webhook du bot Slack
 STATE = Path("seen.json")                   # fichier statut des formations
 
 JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
